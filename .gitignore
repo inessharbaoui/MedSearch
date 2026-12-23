@@ -1,0 +1,5 @@
+corpus/
+index/
+cache/
+__pycache__/
+donnees_utilisateur.json
